@@ -138,7 +138,43 @@ These features help make the dataset more meaningful and support further analysi
 
 ---
 
+## 📊 Key Findings and Observations
 
+1. **Application Categories:** Family has the highest number of applications, followed by Game and Tools.
+
+2. **Application Ratings:** Most applications have ratings concentrated between 4.0 and 4.5.
+
+3. **Free and Paid Applications:** Approximately 92.61% of applications are free, while 7.39% are paid.
+
+4. **Content Ratings:** Everyone is the most common content rating, with 8,382 applications.
+
+5. **Average Rating:** The overall average application rating is approximately 4.20.
+
+6. **Rating by App Type:** Paid applications have a slightly higher average rating (4.27) than free applications (4.20).
+
+7. **Application Size:** The average application size is approximately 21.29 MB among applications with available size information.
+
+8. **Application Price:** The average recorded application price is approximately 1.03.
+
+9. **Data Quality:** Duplicate records and inconsistent entries were identified and handled during preprocessing.
+
+10. **Feature Engineering:** New features were created to analyse application age, pricing, size and popularity.
+
+---
+
+## 📁 Repository Structure
+
+```text
+Google-Play-Store-EDA/
+│
+├── googleplaystore.csv
+│
+├── final_googleplaystore.csv
+│
+├── EDA_feature_engineering.ipynb
+│
+└── README.md
+```
 
 ### File Description
 
